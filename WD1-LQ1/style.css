@@ -1,0 +1,90 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background: url('Anime1.jpg') no-repeat center center/cover;
+    height: 250px;
+    color: white;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+header h1 {
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 15px 30px;
+    border-radius: 10px;
+}
+
+nav {
+    background-color: blue;
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+section {
+    padding: 20px;
+}
+
+h2 {
+    color: darkblue;
+}
+
+.gallery table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+.gallery td {
+    border: 1px solid #ddd;
+    padding: 15px;
+    vertical-align: top;
+}
+
+.gallery img {
+    width: 200px;
+    height: 200px;
+    border-radius: 8px;
+}
+
+.gallery h3,
+.gallery h4 {
+    margin: 10px 0 5px;
+}
+
+.buy-btn {
+    display: inline-block;
+    background: blue;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.buy-btn:hover {
+    background: darkblue;
+}
+
+footer {
+    background: blue;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
